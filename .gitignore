@@ -1,0 +1,7 @@
+node_modules/
+.env
+# Ignore frontend dependencies
+client/node_modules/
+
+# Ignore backend dependencies
+server/node_modules/
